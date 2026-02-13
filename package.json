@@ -1,0 +1,16 @@
+{
+  "name": "aliskill",
+  "version": "1.0.0",
+  "description": "Alibaba sourcing skill for OpenClaw",
+  "main": "scripts/search.js",
+  "scripts": {
+    "search": "node scripts/search.js",
+    "contact": "node scripts/contact-seller.js",
+    "save": "node scripts/save-offer.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "keywords": ["alibaba", "sourcing", "openclaw", "skill"],
+  "license": "MIT"
+}
